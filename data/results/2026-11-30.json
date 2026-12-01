@@ -1,0 +1,287 @@
+{
+ "date": "2026-11-30",
+ "actual": {
+  "002910": 1.22,
+  "024481": 5.38,
+  "015060": 6.17,
+  "001672": 6.36
+ },
+ "scoredAt": "2026-12-01T12:38:43+08:00",
+ "comparisonCutoff": "2026-11-30T09:15:00+08:00",
+ "scores": {
+  "ai": {
+   "002910": {
+    "pred": 2.5,
+    "actual": 1.22,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 1.28,
+    "lo": 1,
+    "hi": 4,
+    "inRange": true
+   },
+   "024481": {
+    "pred": 1.5,
+    "actual": 5.38,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 3.88,
+    "lo": -0.5,
+    "hi": 3.5,
+    "inRange": false
+   },
+   "015060": {
+    "pred": 1.2,
+    "actual": 6.17,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 4.97,
+    "lo": -0.8,
+    "hi": 3.2,
+    "inRange": false
+   },
+   "001672": {
+    "pred": 1,
+    "actual": 6.36,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 5.36,
+    "lo": -1,
+    "hi": 3,
+    "inRange": false
+   }
+  },
+  "model": {
+   "002910": {
+    "pred": 0,
+    "actual": 1.22,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 1.22
+   },
+   "024481": {
+    "pred": 0,
+    "actual": 5.38,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 5.38
+   },
+   "015060": {
+    "pred": 0,
+    "actual": 6.17,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 6.17
+   },
+   "001672": {
+    "pred": 0,
+    "actual": 6.36,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 6.36
+   }
+  },
+  "bench_external_raw": {
+   "002910": {
+    "pred": 4.69,
+    "actual": 1.22,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 3.47
+   },
+   "024481": {
+    "pred": 4.69,
+    "actual": 5.38,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 0.69
+   },
+   "015060": {
+    "pred": 4.69,
+    "actual": 6.17,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 1.48
+   },
+   "001672": {
+    "pred": 2.61,
+    "actual": 6.36,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 3.75
+   }
+  },
+  "bench_external_beta": {
+   "002910": {
+    "pred": 1.12,
+    "actual": 1.22,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 0.1
+   },
+   "024481": {
+    "pred": 1.12,
+    "actual": 5.38,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 4.26
+   },
+   "015060": {
+    "pred": 1.12,
+    "actual": 6.17,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 5.05
+   },
+   "001672": {
+    "pred": 0.62,
+    "actual": 6.36,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 5.74
+   }
+  },
+  "bench_prev": {
+   "002910": {
+    "pred": 3.99,
+    "actual": 1.22,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 2.77
+   },
+   "024481": {
+    "pred": 12.83,
+    "actual": 5.38,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 7.45
+   },
+   "015060": {
+    "pred": 11.24,
+    "actual": 6.17,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 5.07
+   },
+   "001672": {
+    "pred": 10.95,
+    "actual": 6.36,
+    "dirPred": "涨",
+    "dirActual": "涨",
+    "hit": true,
+    "absErr": 4.59
+   }
+  },
+  "bench_zero": {
+   "002910": {
+    "pred": 0,
+    "actual": 1.22,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 1.22
+   },
+   "024481": {
+    "pred": 0,
+    "actual": 5.38,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 5.38
+   },
+   "015060": {
+    "pred": 0,
+    "actual": 6.17,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 6.17
+   },
+   "001672": {
+    "pred": 0,
+    "actual": 6.36,
+    "dirPred": "平",
+    "dirActual": "涨",
+    "hit": false,
+    "absErr": 6.36
+   }
+  }
+ },
+ "meta": {
+  "user": {
+   "status": "absent"
+  },
+  "ai": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening",
+   "aiVersion": "draft-4@2026-11-30",
+   "modelName": "gemini-3.6-flash"
+  },
+  "model": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening",
+   "modelVersion": "v1.0"
+  },
+  "bench_external_raw": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening"
+  },
+  "bench_external_beta": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening"
+  },
+  "bench_prev": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening"
+  },
+  "bench_zero": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-11-30T05:41:33+08:00",
+   "snapshotId": "2026-11-30/evening"
+  }
+ },
+ "versions": [
+  {
+   "v": 1,
+   "at": "2026-12-01T12:38:43+08:00",
+   "actual": {
+    "002910": 1.22,
+    "024481": 5.38,
+    "015060": 6.17,
+    "001672": 6.36
+   },
+   "source": "天天基金",
+   "reason": "首次结算"
+  }
+ ]
+}

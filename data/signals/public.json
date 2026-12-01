@@ -29,32 +29,32 @@
     "implied": 1.23
    },
    "holdout": {
-    "obs": 118,
-    "days": 28,
-    "hitObs": 58,
-    "up": 58,
+    "obs": 122,
+    "days": 29,
+    "hitObs": 62,
+    "up": 62,
     "down": 60,
-    "rate": 51.19,
-    "lo": 33.68,
-    "hi": 68.41,
-    "base": 46.92,
-    "p": 0.325,
-    "signal_mean_forecast_mae": 2.25,
-    "implied": 0.04
+    "rate": 52.87,
+    "lo": 35.46,
+    "hi": 69.61,
+    "base": 47.62,
+    "p": 0.286,
+    "signal_mean_forecast_mae": 2.33,
+    "implied": 0.2
    },
    "forward": {
-    "obs": 53,
-    "days": 11,
-    "hitObs": 26,
-    "up": 26,
+    "obs": 57,
+    "days": 12,
+    "hitObs": 30,
+    "up": 30,
     "down": 27,
-    "rate": 49.09,
-    "lo": 23.89,
-    "hi": 74.76,
-    "base": 38.89,
-    "p": 0.244,
-    "signal_mean_forecast_mae": 2.79,
-    "implied": -0.25
+    "rate": 53.33,
+    "lo": 27.94,
+    "hi": 77.11,
+    "base": 40.54,
+    "p": 0.183,
+    "signal_mean_forecast_mae": 2.92,
+    "implied": 0.11
    }
   },
   "bhPass": false
@@ -97,8 +97,8 @@
     "rate": 58.72,
     "lo": 39.9,
     "hi": 75.3,
-    "base": 53.08,
-    "p": 0.282,
+    "base": 52.38,
+    "p": 0.259,
     "signal_mean_forecast_mae": 2.43,
     "implied": -1.34
    },
@@ -111,8 +111,8 @@
     "rate": 65.67,
     "lo": 40.8,
     "hi": 84.15,
-    "base": 61.11,
-    "p": 0.359,
+    "base": 59.46,
+    "p": 0.312,
     "signal_mean_forecast_mae": 2.51,
     "implied": -1.73
    }
@@ -157,8 +157,8 @@
     "rate": 41.42,
     "lo": 26.57,
     "hi": 58.01,
-    "base": 46.92,
-    "p": 0.74,
+    "base": 47.62,
+    "p": 0.765,
     "signal_mean_forecast_mae": 2.69,
     "implied": -0.89
    },
@@ -171,8 +171,8 @@
     "rate": 39.37,
     "lo": 23.86,
     "hi": 57.37,
-    "base": 38.89,
-    "p": 0.479,
+    "base": 40.54,
+    "p": 0.551,
     "signal_mean_forecast_mae": 2.92,
     "implied": -1.01
    }
@@ -209,32 +209,32 @@
     "implied": 0.54
    },
    "holdout": {
-    "obs": 27,
-    "days": 13,
+    "obs": 30,
+    "days": 14,
     "hitObs": 14,
-    "up": 13,
+    "up": 16,
     "down": 14,
-    "rate": 65.13,
-    "lo": 38.66,
-    "hi": 84.7,
-    "base": 53.08,
-    "p": 0.192,
-    "signal_mean_forecast_mae": 2,
-    "implied": 0.31
+    "rate": 60.48,
+    "lo": 35.42,
+    "hi": 81.02,
+    "base": 52.38,
+    "p": 0.272,
+    "signal_mean_forecast_mae": 2.33,
+    "implied": 0.88
    },
    "forward": {
-    "obs": 3,
-    "days": 2,
+    "obs": 6,
+    "days": 3,
     "hitObs": 1,
-    "up": 2,
+    "up": 5,
     "down": 1,
-    "rate": 50,
-    "lo": 9.45,
-    "hi": 90.55,
-    "base": 61.11,
-    "p": 0.626,
-    "signal_mean_forecast_mae": 3.4,
-    "implied": -0.05
+    "rate": 33.33,
+    "lo": 6.15,
+    "hi": 79.23,
+    "base": 59.46,
+    "p": 0.822,
+    "signal_mean_forecast_mae": 3.12,
+    "implied": 2.96
    }
   },
   "bhPass": false
@@ -277,8 +277,8 @@
     "rate": 51.01,
     "lo": 34.76,
     "hi": 67.05,
-    "base": 46.92,
-    "p": 0.319,
+    "base": 47.62,
+    "p": 0.348,
     "signal_mean_forecast_mae": 2.71,
     "implied": -0.25
    },
@@ -291,8 +291,8 @@
     "rate": 43.18,
     "lo": 25.07,
     "hi": 63.32,
-    "base": 38.89,
-    "p": 0.34,
+    "base": 40.54,
+    "p": 0.4,
     "signal_mean_forecast_mae": 3.15,
     "implied": -0.35
    }
@@ -337,7 +337,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 46.92,
+    "base": 47.62,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -351,7 +351,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 38.89,
+    "base": 40.54,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -397,7 +397,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 53.08,
+    "base": 52.38,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -411,7 +411,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 61.11,
+    "base": 59.46,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -457,7 +457,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 53.08,
+    "base": 52.38,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -471,7 +471,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 61.11,
+    "base": 59.46,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -517,7 +517,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 46.92,
+    "base": 47.62,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -531,7 +531,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 38.89,
+    "base": 40.54,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -577,8 +577,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 65.76,
-    "base": 46.92,
-    "p": 0.908,
+    "base": 47.62,
+    "p": 0.911,
     "signal_mean_forecast_mae": 1.66,
     "implied": -3.81
    },
@@ -591,8 +591,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 38.89,
-    "p": 0.787,
+    "base": 40.54,
+    "p": 0.796,
     "signal_mean_forecast_mae": 0.86,
     "implied": -2.75
    }
@@ -629,32 +629,32 @@
     "implied": 0.4
    },
    "holdout": {
-    "obs": 43,
-    "days": 36,
-    "hitObs": 15,
-    "up": 15,
+    "obs": 44,
+    "days": 37,
+    "hitObs": 16,
+    "up": 16,
     "down": 28,
-    "rate": 38.89,
-    "lo": 24.78,
-    "hi": 55.14,
-    "base": 46.92,
-    "p": 0.833,
-    "signal_mean_forecast_mae": 2.63,
-    "implied": -0.55
+    "rate": 40.54,
+    "lo": 26.35,
+    "hi": 56.51,
+    "base": 47.62,
+    "p": 0.806,
+    "signal_mean_forecast_mae": 2.62,
+    "implied": -0.51
    },
    "forward": {
-    "obs": 33,
-    "days": 26,
-    "hitObs": 8,
-    "up": 8,
+    "obs": 34,
+    "days": 27,
+    "hitObs": 9,
+    "up": 9,
     "down": 25,
-    "rate": 26.92,
-    "lo": 13.7,
-    "hi": 46.08,
-    "base": 38.89,
-    "p": 0.895,
+    "rate": 29.63,
+    "lo": 15.85,
+    "hi": 48.48,
+    "base": 40.54,
+    "p": 0.876,
     "signal_mean_forecast_mae": 2.87,
-    "implied": -0.92
+    "implied": -0.86
    }
   },
   "bhPass": false
@@ -697,8 +697,8 @@
     "rate": 44.95,
     "lo": 29.4,
     "hi": 61.55,
-    "base": 53.08,
-    "p": 0.825,
+    "base": 52.38,
+    "p": 0.804,
     "signal_mean_forecast_mae": 1.57,
     "implied": 0.33
    },
@@ -711,8 +711,8 @@
     "rate": 49.12,
     "lo": 28.77,
     "hi": 69.77,
-    "base": 61.11,
-    "p": 0.858,
+    "base": 59.46,
+    "p": 0.821,
     "signal_mean_forecast_mae": 1.53,
     "implied": 0.03
    }
@@ -749,32 +749,32 @@
     "implied": 0.24
    },
    "holdout": {
-    "obs": 75,
-    "days": 15,
+    "obs": 79,
+    "days": 16,
     "hitObs": 38,
-    "up": 37,
+    "up": 41,
     "down": 38,
-    "rate": 50.67,
-    "lo": 27.96,
-    "hi": 73.11,
-    "base": 53.08,
-    "p": 0.574,
-    "signal_mean_forecast_mae": 2.76,
-    "implied": -0.38
+    "rate": 47.5,
+    "lo": 26.01,
+    "hi": 69.96,
+    "base": 52.38,
+    "p": 0.652,
+    "signal_mean_forecast_mae": 2.85,
+    "implied": -0.12
    },
    "forward": {
-    "obs": 35,
-    "days": 7,
+    "obs": 39,
+    "days": 8,
     "hitObs": 20,
-    "up": 15,
+    "up": 19,
     "down": 20,
-    "rate": 57.14,
-    "lo": 25.05,
-    "hi": 84.18,
-    "base": 61.11,
-    "p": 0.585,
-    "signal_mean_forecast_mae": 2.83,
-    "implied": -1.06
+    "rate": 50,
+    "lo": 21.52,
+    "hi": 78.48,
+    "base": 59.46,
+    "p": 0.707,
+    "signal_mean_forecast_mae": 3.04,
+    "implied": -0.46
    }
   },
   "bhPass": false
@@ -809,32 +809,32 @@
     "implied": -0.13
    },
    "holdout": {
-    "obs": 31,
-    "days": 8,
-    "hitObs": 9,
-    "up": 9,
+    "obs": 35,
+    "days": 9,
+    "hitObs": 13,
+    "up": 13,
     "down": 22,
-    "rate": 28.13,
-    "lo": 8.65,
-    "hi": 61.8,
-    "base": 46.92,
-    "p": 0.857,
-    "signal_mean_forecast_mae": 2.67,
-    "implied": -1.22
+    "rate": 36.11,
+    "lo": 13.67,
+    "hi": 66.86,
+    "base": 47.62,
+    "p": 0.755,
+    "signal_mean_forecast_mae": 3,
+    "implied": -0.54
    },
    "forward": {
-    "obs": 20,
-    "days": 5,
-    "hitObs": 3,
-    "up": 3,
+    "obs": 24,
+    "days": 6,
+    "hitObs": 7,
+    "up": 7,
     "down": 17,
-    "rate": 15,
-    "lo": 2.19,
-    "hi": 58.23,
-    "base": 38.89,
-    "p": 0.863,
-    "signal_mean_forecast_mae": 2.26,
-    "implied": -2.79
+    "rate": 29.17,
+    "lo": 7.76,
+    "hi": 66.84,
+    "base": 40.54,
+    "p": 0.715,
+    "signal_mean_forecast_mae": 3.1,
+    "implied": -1.53
    }
   },
   "bhPass": false
@@ -868,32 +868,32 @@
     "implied": 0.88
    },
    "holdout": {
-    "obs": 80,
-    "days": 16,
-    "hitObs": 41,
-    "up": 41,
+    "obs": 84,
+    "days": 17,
+    "hitObs": 45,
+    "up": 45,
     "down": 39,
-    "rate": 51.25,
-    "lo": 29.01,
-    "hi": 73,
-    "base": 46.92,
-    "p": 0.364,
-    "signal_mean_forecast_mae": 2.1,
-    "implied": 0.02
+    "rate": 54.12,
+    "lo": 31.95,
+    "hi": 74.77,
+    "base": 47.62,
+    "p": 0.296,
+    "signal_mean_forecast_mae": 2.22,
+    "implied": 0.25
    },
    "forward": {
-    "obs": 45,
-    "days": 9,
-    "hitObs": 22,
-    "up": 22,
+    "obs": 49,
+    "days": 10,
+    "hitObs": 26,
+    "up": 26,
     "down": 23,
-    "rate": 48.89,
-    "lo": 21.88,
-    "hi": 76.56,
-    "base": 38.89,
-    "p": 0.269,
-    "signal_mean_forecast_mae": 2.21,
-    "implied": -0.49
+    "rate": 54,
+    "lo": 26.61,
+    "hi": 79.17,
+    "base": 40.54,
+    "p": 0.193,
+    "signal_mean_forecast_mae": 2.42,
+    "implied": -0.06
    }
   },
   "bhPass": false
@@ -935,8 +935,8 @@
     "rate": 71.18,
     "lo": 47.44,
     "hi": 87.11,
-    "base": 53.08,
-    "p": 0.067,
+    "base": 52.38,
+    "p": 0.06,
     "signal_mean_forecast_mae": 2.56,
     "implied": -2.03
    },
@@ -949,8 +949,8 @@
     "rate": 73.85,
     "lo": 46.72,
     "hi": 90.09,
-    "base": 61.11,
-    "p": 0.173,
+    "base": 59.46,
+    "p": 0.145,
     "signal_mean_forecast_mae": 2.46,
     "implied": -2.05
    }
@@ -986,32 +986,32 @@
     "implied": 0.4
    },
    "holdout": {
-    "obs": 75,
-    "days": 25,
-    "hitObs": 38,
-    "up": 38,
+    "obs": 80,
+    "days": 27,
+    "hitObs": 43,
+    "up": 43,
     "down": 37,
-    "rate": 50.27,
-    "lo": 31.98,
-    "hi": 68.48,
-    "base": 46.92,
-    "p": 0.369,
-    "signal_mean_forecast_mae": 2.16,
-    "implied": -0.18
+    "rate": 53.95,
+    "lo": 35.86,
+    "hi": 71.06,
+    "base": 47.62,
+    "p": 0.255,
+    "signal_mean_forecast_mae": 2.32,
+    "implied": 0.14
    },
    "forward": {
-    "obs": 25,
-    "days": 10,
-    "hitObs": 10,
-    "up": 10,
+    "obs": 30,
+    "days": 12,
+    "hitObs": 15,
+    "up": 15,
     "down": 15,
-    "rate": 47.5,
-    "lo": 21.88,
-    "hi": 74.51,
-    "base": 38.89,
-    "p": 0.288,
-    "signal_mean_forecast_mae": 2.01,
-    "implied": -0.96
+    "rate": 56.25,
+    "lo": 30.26,
+    "hi": 79.21,
+    "base": 40.54,
+    "p": 0.134,
+    "signal_mean_forecast_mae": 2.65,
+    "implied": 0.02
    }
   },
   "bhPass": false
@@ -1053,8 +1053,8 @@
     "rate": 47.39,
     "lo": 32.67,
     "hi": 62.58,
-    "base": 53.08,
-    "p": 0.762,
+    "base": 52.38,
+    "p": 0.734,
     "signal_mean_forecast_mae": 2.53,
     "implied": -0.14
    },
@@ -1067,8 +1067,8 @@
     "rate": 47.47,
     "lo": 30.16,
     "hi": 65.41,
-    "base": 61.11,
-    "p": 0.927,
+    "base": 59.46,
+    "p": 0.898,
     "signal_mean_forecast_mae": 2.62,
     "implied": -0.2
    }
@@ -1104,32 +1104,32 @@
     "implied": 0.41
    },
    "holdout": {
-    "obs": 20,
-    "days": 4,
-    "hitObs": 6,
-    "up": 6,
+    "obs": 24,
+    "days": 5,
+    "hitObs": 10,
+    "up": 10,
     "down": 14,
-    "rate": 30,
-    "lo": 6.26,
-    "hi": 73.34,
-    "base": 46.92,
-    "p": 0.751,
-    "signal_mean_forecast_mae": 2.3,
-    "implied": -2.06
+    "rate": 44,
+    "lo": 13.78,
+    "hi": 79.43,
+    "base": 47.62,
+    "p": 0.564,
+    "signal_mean_forecast_mae": 2.94,
+    "implied": -0.92
    },
    "forward": {
-    "obs": 20,
-    "days": 4,
-    "hitObs": 6,
-    "up": 6,
+    "obs": 24,
+    "days": 5,
+    "hitObs": 10,
+    "up": 10,
     "down": 14,
-    "rate": 30,
-    "lo": 6.26,
-    "hi": 73.34,
-    "base": 38.89,
-    "p": 0.642,
-    "signal_mean_forecast_mae": 2.3,
-    "implied": -2.06
+    "rate": 44,
+    "lo": 13.78,
+    "hi": 79.43,
+    "base": 40.54,
+    "p": 0.437,
+    "signal_mean_forecast_mae": 2.94,
+    "implied": -0.92
    }
   },
   "bhPass": false
@@ -1172,8 +1172,8 @@
     "rate": 25.71,
     "lo": 6.92,
     "hi": 61.72,
-    "base": 46.92,
-    "p": 0.87,
+    "base": 47.62,
+    "p": 0.877,
     "signal_mean_forecast_mae": 1.62,
     "implied": -1.57
    },
@@ -1186,8 +1186,8 @@
     "rate": 20,
     "lo": 2.46,
     "hi": 71.23,
-    "base": 40,
-    "p": 0.76,
+    "base": 41.82,
+    "p": 0.778,
     "signal_mean_forecast_mae": 1.56,
     "implied": -1.9
    }
@@ -1232,8 +1232,8 @@
     "rate": 52.5,
     "lo": 37.5,
     "hi": 67.06,
-    "base": 53.08,
-    "p": 0.529,
+    "base": 52.38,
+    "p": 0.494,
     "signal_mean_forecast_mae": 2.69,
     "implied": -0.3
    },
@@ -1246,8 +1246,8 @@
     "rate": 60.61,
     "lo": 40.12,
     "hi": 77.93,
-    "base": 60,
-    "p": 0.477,
+    "base": 58.18,
+    "p": 0.409,
     "signal_mean_forecast_mae": 2.98,
     "implied": -0.21
    }
@@ -1292,8 +1292,8 @@
     "rate": 51.75,
     "lo": 30.96,
     "hi": 71.95,
-    "base": 46.92,
-    "p": 0.336,
+    "base": 47.62,
+    "p": 0.359,
     "signal_mean_forecast_mae": 2.83,
     "implied": -0.18
    },
@@ -1306,8 +1306,8 @@
     "rate": 54.17,
     "lo": 28.6,
     "hi": 77.71,
-    "base": 41.29,
-    "p": 0.182,
+    "base": 43.13,
+    "p": 0.22,
     "signal_mean_forecast_mae": 3.22,
     "implied": 0.24
    }
@@ -1352,8 +1352,8 @@
     "rate": 38.64,
     "lo": 16.63,
     "hi": 66.52,
-    "base": 46.92,
-    "p": 0.709,
+    "base": 47.62,
+    "p": 0.725,
     "signal_mean_forecast_mae": 2.66,
     "implied": -1.38
    },
@@ -1366,8 +1366,8 @@
     "rate": 36.46,
     "lo": 13.09,
     "hi": 68.62,
-    "base": 41.29,
-    "p": 0.609,
+    "base": 43.13,
+    "p": 0.648,
     "signal_mean_forecast_mae": 3.03,
     "implied": -1.65
    }
@@ -1412,8 +1412,8 @@
     "rate": 56.58,
     "lo": 35.6,
     "hi": 75.45,
-    "base": 53.08,
-    "p": 0.377,
+    "base": 52.38,
+    "p": 0.353,
     "signal_mean_forecast_mae": 2.29,
     "implied": -0.92
    },
@@ -1426,8 +1426,8 @@
     "rate": 62.27,
     "lo": 34.23,
     "hi": 83.96,
-    "base": 57.33,
-    "p": 0.37,
+    "base": 55.48,
+    "p": 0.325,
     "signal_mean_forecast_mae": 2.71,
     "implied": -1.22
    }
@@ -1472,8 +1472,8 @@
     "rate": 44.71,
     "lo": 24.31,
     "hi": 67.05,
-    "base": 53.08,
-    "p": 0.756,
+    "base": 52.38,
+    "p": 0.737,
     "signal_mean_forecast_mae": 2.18,
     "implied": -0.3
    },
@@ -1486,8 +1486,8 @@
     "rate": 48.75,
     "lo": 20.68,
     "hi": 77.63,
-    "base": 57.33,
-    "p": 0.688,
+    "base": 55.48,
+    "p": 0.649,
     "signal_mean_forecast_mae": 2.84,
     "implied": -0.63
    }
@@ -1532,8 +1532,8 @@
     "rate": 46.92,
     "lo": 23.78,
     "hi": 71.47,
-    "base": 53.08,
-    "p": 0.672,
+    "base": 52.38,
+    "p": 0.653,
     "signal_mean_forecast_mae": 1.97,
     "implied": -0.31
    },
@@ -1546,8 +1546,8 @@
     "rate": 48,
     "lo": 15.93,
     "hi": 81.81,
-    "base": 55.86,
-    "p": 0.638,
+    "base": 54,
+    "p": 0.606,
     "signal_mean_forecast_mae": 2.82,
     "implied": -0.24
    }
@@ -1592,8 +1592,8 @@
     "rate": 41.43,
     "lo": 14.99,
     "hi": 73.95,
-    "base": 53.08,
-    "p": 0.732,
+    "base": 52.38,
+    "p": 0.719,
     "signal_mean_forecast_mae": 2.01,
     "implied": -0.26
    },
@@ -1606,8 +1606,8 @@
     "rate": 31.67,
     "lo": 8.89,
     "hi": 68.75,
-    "base": 55.86,
-    "p": 0.884,
+    "base": 54,
+    "p": 0.864,
     "signal_mean_forecast_mae": 1.77,
     "implied": 0.39
    }
@@ -1652,8 +1652,8 @@
     "rate": 73,
     "lo": 42.37,
     "hi": 90.86,
-    "base": 53.08,
-    "p": 0.103,
+    "base": 52.38,
+    "p": 0.096,
     "signal_mean_forecast_mae": 1.7,
     "implied": -1.62
    },
@@ -1666,8 +1666,8 @@
     "rate": 66.67,
     "lo": 20.77,
     "hi": 93.85,
-    "base": 55.86,
-    "p": 0.353,
+    "base": 54,
+    "p": 0.33,
     "signal_mean_forecast_mae": 2.07,
     "implied": -1.48
    }
@@ -1712,8 +1712,8 @@
     "rate": 46.89,
     "lo": 28.11,
     "hi": 66.6,
-    "base": 53.08,
-    "p": 0.72,
+    "base": 52.38,
+    "p": 0.697,
     "signal_mean_forecast_mae": 2.45,
     "implied": 0.16
    },
@@ -1726,8 +1726,8 @@
     "rate": 35.45,
     "lo": 14.59,
     "hi": 63.85,
-    "base": 55.86,
-    "p": 0.914,
+    "base": 54,
+    "p": 0.891,
     "signal_mean_forecast_mae": 3.03,
     "implied": 0.89
    }
@@ -1772,8 +1772,8 @@
     "rate": 54,
     "lo": 19.36,
     "hi": 85.16,
-    "base": 53.08,
-    "p": 0.484,
+    "base": 52.38,
+    "p": 0.471,
     "signal_mean_forecast_mae": 1.69,
     "implied": -0.84
    },
@@ -1786,8 +1786,8 @@
     "rate": 40,
     "lo": 3.58,
     "hi": 92.29,
-    "base": 56.3,
-    "p": 0.629,
+    "base": 54.29,
+    "p": 0.613,
     "signal_mean_forecast_mae": 1.44,
     "implied": 0.06
    }
@@ -1832,8 +1832,8 @@
     "rate": 63.89,
     "lo": 19.26,
     "hi": 92.92,
-    "base": 46.92,
-    "p": 0.278,
+    "base": 47.62,
+    "p": 0.286,
     "signal_mean_forecast_mae": 2.27,
     "implied": 1.51
    },
@@ -1846,8 +1846,8 @@
     "rate": 83.33,
     "lo": 24.08,
     "hi": 98.75,
-    "base": 43.7,
-    "p": 0.129,
+    "base": 45.71,
+    "p": 0.143,
     "signal_mean_forecast_mae": 1.7,
     "implied": 2.93
    }
@@ -1892,8 +1892,8 @@
     "rate": 58.75,
     "lo": 27.73,
     "hi": 84.09,
-    "base": 46.92,
-    "p": 0.251,
+    "base": 47.62,
+    "p": 0.264,
     "signal_mean_forecast_mae": 3.33,
     "implied": 0.18
    },
@@ -1906,8 +1906,8 @@
     "rate": 80,
     "lo": 33.68,
     "hi": 96.92,
-    "base": 42.15,
-    "p": 0.063,
+    "base": 44.44,
+    "p": 0.076,
     "signal_mean_forecast_mae": 3.2,
     "implied": 2.51
    }
@@ -1952,8 +1952,8 @@
     "rate": 50,
     "lo": 31.08,
     "hi": 68.92,
-    "base": 46.92,
-    "p": 0.384,
+    "base": 47.62,
+    "p": 0.41,
     "signal_mean_forecast_mae": 2.68,
     "implied": -0.7
    },
@@ -1966,8 +1966,8 @@
     "rate": 52.73,
     "lo": 26.61,
     "hi": 77.43,
-    "base": 42.15,
-    "p": 0.239,
+    "base": 44.44,
+    "p": 0.29,
     "signal_mean_forecast_mae": 3.27,
     "implied": -0.15
    }
@@ -2012,8 +2012,8 @@
     "rate": 50,
     "lo": 31.08,
     "hi": 68.92,
-    "base": 46.92,
-    "p": 0.384,
+    "base": 47.62,
+    "p": 0.41,
     "signal_mean_forecast_mae": 2.68,
     "implied": -0.7
    },
@@ -2026,8 +2026,8 @@
     "rate": 52.73,
     "lo": 26.61,
     "hi": 77.43,
-    "base": 42.15,
-    "p": 0.239,
+    "base": 44.44,
+    "p": 0.29,
     "signal_mean_forecast_mae": 3.27,
     "implied": -0.15
    }
@@ -2072,8 +2072,8 @@
     "rate": 40,
     "lo": 13.05,
     "hi": 74.76,
-    "base": 53.08,
-    "p": 0.74,
+    "base": 52.38,
+    "p": 0.728,
     "signal_mean_forecast_mae": 3.17,
     "implied": -0.52
    },
@@ -2086,8 +2086,8 @@
     "rate": 35,
     "lo": 8.16,
     "hi": 76.53,
-    "base": 54.95,
-    "p": 0.789,
+    "base": 52.59,
+    "p": 0.759,
     "signal_mean_forecast_mae": 2.96,
     "implied": 0.04
    }
@@ -2132,8 +2132,8 @@
     "rate": 50.76,
     "lo": 31.37,
     "hi": 69.92,
-    "base": 53.08,
-    "p": 0.587,
+    "base": 52.38,
+    "p": 0.561,
     "signal_mean_forecast_mae": 2.79,
     "implied": -0.32
    },
@@ -2146,8 +2146,8 @@
     "rate": 50,
     "lo": 22.65,
     "hi": 77.35,
-    "base": 57.55,
-    "p": 0.677,
+    "base": 54.95,
+    "p": 0.617,
     "signal_mean_forecast_mae": 3.39,
     "implied": 0.13
    }
@@ -2192,8 +2192,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 53.08,
-    "p": 0.856,
+    "base": 52.38,
+    "p": 0.853,
     "signal_mean_forecast_mae": 0,
     "implied": 3.63
    },
@@ -2206,8 +2206,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 57.55,
-    "p": 0.878,
+    "base": 54.95,
+    "p": 0.865,
     "signal_mean_forecast_mae": 0,
     "implied": 3.63
    }
@@ -2252,8 +2252,8 @@
     "rate": 62.5,
     "lo": 30.57,
     "hi": 86.32,
-    "base": 46.92,
-    "p": 0.189,
+    "base": 47.62,
+    "p": 0.2,
     "signal_mean_forecast_mae": 3.28,
     "implied": 1.3
    },
@@ -2266,8 +2266,8 @@
     "rate": 75,
     "lo": 30.06,
     "hi": 95.44,
-    "base": 44.55,
-    "p": 0.11,
+    "base": 47.17,
+    "p": 0.132,
     "signal_mean_forecast_mae": 3.25,
     "implied": 2.76
    }
@@ -2312,8 +2312,8 @@
     "rate": 48.21,
     "lo": 31.07,
     "hi": 65.79,
-    "base": 46.92,
-    "p": 0.445,
+    "base": 47.62,
+    "p": 0.475,
     "signal_mean_forecast_mae": 2.68,
     "implied": -0.17
    },
@@ -2326,8 +2326,8 @@
     "rate": 50,
     "lo": 24.56,
     "hi": 75.44,
-    "base": 44.55,
-    "p": 0.358,
+    "base": 47.17,
+    "p": 0.425,
     "signal_mean_forecast_mae": 3.67,
     "implied": 0.09
    }
@@ -2372,8 +2372,8 @@
     "rate": 47.39,
     "lo": 32.67,
     "hi": 62.58,
-    "base": 53.08,
-    "p": 0.762,
+    "base": 52.38,
+    "p": 0.734,
     "signal_mean_forecast_mae": 2.53,
     "implied": -0.14
    },
@@ -2386,8 +2386,8 @@
     "rate": 27.44,
     "lo": 10.66,
     "hi": 54.51,
-    "base": 53.13,
-    "p": 0.968,
+    "base": 50.5,
+    "p": 0.952,
     "signal_mean_forecast_mae": 2.99,
     "implied": 1.12
    }
@@ -2432,8 +2432,8 @@
     "rate": 73.33,
     "lo": 32.33,
     "hi": 94.06,
-    "base": 53.08,
-    "p": 0.182,
+    "base": 52.38,
+    "p": 0.174,
     "signal_mean_forecast_mae": 3.37,
     "implied": -3.27
    },
@@ -2446,8 +2446,8 @@
     "rate": 83.33,
     "lo": 24.08,
     "hi": 98.75,
-    "base": 53.13,
-    "p": 0.196,
+    "base": 50.5,
+    "p": 0.176,
     "signal_mean_forecast_mae": 2.73,
     "implied": -2.3
    }
@@ -2492,8 +2492,8 @@
     "rate": 38.46,
     "lo": 17.71,
     "hi": 64.48,
-    "base": 46.92,
-    "p": 0.729,
+    "base": 47.62,
+    "p": 0.746,
     "signal_mean_forecast_mae": 4.06,
     "implied": 0.47
    },
@@ -2506,8 +2506,8 @@
     "rate": 80,
     "lo": 37.55,
     "hi": 96.38,
-    "base": 48.84,
-    "p": 0.082,
+    "base": 51.65,
+    "p": 0.102,
     "signal_mean_forecast_mae": 3.51,
     "implied": 4.48
    }
@@ -2552,8 +2552,8 @@
     "rate": 33.33,
     "lo": 8.67,
     "hi": 72.48,
-    "base": 46.92,
-    "p": 0.729,
+    "base": 47.62,
+    "p": 0.739,
     "signal_mean_forecast_mae": 2.95,
     "implied": -0.17
    },
@@ -2566,8 +2566,8 @@
     "rate": 50,
     "lo": 9.45,
     "hi": 90.55,
-    "base": 48.84,
-    "p": 0.487,
+    "base": 51.65,
+    "p": 0.519,
     "signal_mean_forecast_mae": 1.82,
     "implied": 3.28
    }
@@ -2612,8 +2612,8 @@
     "rate": 62.67,
     "lo": 38.09,
     "hi": 82.08,
-    "base": 53.08,
-    "p": 0.229,
+    "base": 52.38,
+    "p": 0.213,
     "signal_mean_forecast_mae": 2.67,
     "implied": -1.56
    },
@@ -2626,8 +2626,8 @@
     "rate": 70,
     "lo": 32.52,
     "hi": 91.87,
-    "base": 54.32,
-    "p": 0.22,
+    "base": 51.16,
+    "p": 0.178,
     "signal_mean_forecast_mae": 2.86,
     "implied": -1.6
    }
@@ -2672,8 +2672,8 @@
     "rate": 70,
     "lo": 17.43,
     "hi": 96.27,
-    "base": 53.08,
-    "p": 0.316,
+    "base": 52.38,
+    "p": 0.309,
     "signal_mean_forecast_mae": 3.03,
     "implied": -2.31
    },
@@ -2686,8 +2686,8 @@
     "rate": 40,
     "lo": 3.58,
     "hi": 92.29,
-    "base": 54.32,
-    "p": 0.613,
+    "base": 51.16,
+    "p": 0.588,
     "signal_mean_forecast_mae": 2.97,
     "implied": -0.79
    }
@@ -2732,8 +2732,8 @@
     "rate": 50.98,
     "lo": 29.34,
     "hi": 72.26,
-    "base": 46.92,
-    "p": 0.369,
+    "base": 47.62,
+    "p": 0.391,
     "signal_mean_forecast_mae": 2.86,
     "implied": 0.71
    },
@@ -2746,8 +2746,8 @@
     "rate": 75,
     "lo": 30.06,
     "hi": 95.44,
-    "base": 44.74,
-    "p": 0.112,
+    "base": 48.15,
+    "p": 0.141,
     "signal_mean_forecast_mae": 1.97,
     "implied": 2.56
    }
@@ -2784,32 +2784,32 @@
     "implied": -0.94
    },
    "holdout": {
-    "obs": 0,
-    "days": 0,
-    "hitObs": 0,
-    "up": 0,
+    "obs": 4,
+    "days": 1,
+    "hitObs": 4,
+    "up": 4,
     "down": 0,
-    "rate": null,
-    "lo": null,
-    "hi": null,
-    "base": 46.92,
-    "p": null,
-    "signal_mean_forecast_mae": null,
-    "implied": null
+    "rate": 100,
+    "lo": 20.65,
+    "hi": 100,
+    "base": 47.62,
+    "p": 0.147,
+    "signal_mean_forecast_mae": 1.78,
+    "implied": 4.78
    },
    "forward": {
-    "obs": 0,
-    "days": 0,
-    "hitObs": 0,
-    "up": 0,
+    "obs": 4,
+    "days": 1,
+    "hitObs": 4,
+    "up": 4,
     "down": 0,
-    "rate": null,
-    "lo": null,
-    "hi": null,
-    "base": 46.48,
-    "p": null,
-    "signal_mean_forecast_mae": null,
-    "implied": null
+    "rate": 100,
+    "lo": 20.65,
+    "hi": 100,
+    "base": 50,
+    "p": 0.159,
+    "signal_mean_forecast_mae": 1.78,
+    "implied": 4.78
    }
   },
   "bhPass": false
@@ -2852,8 +2852,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 46.92,
-    "p": 0.826,
+    "base": 47.62,
+    "p": 0.83,
     "signal_mean_forecast_mae": 0,
     "implied": -1.26
    },
@@ -2866,7 +2866,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 46.48,
+    "base": 50,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -2912,8 +2912,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 53.08,
-    "p": 0.856,
+    "base": 52.38,
+    "p": 0.853,
     "signal_mean_forecast_mae": 0.98,
     "implied": 1.19
    },
@@ -2926,7 +2926,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 62.3,
+    "base": 57.58,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -2964,32 +2964,32 @@
     "implied": -0.8
    },
    "holdout": {
-    "obs": 15,
+    "obs": 19,
+    "days": 4,
+    "hitObs": 12,
+    "up": 12,
+    "down": 7,
+    "rate": 65,
+    "lo": 23.47,
+    "hi": 91.84,
+    "base": 47.62,
+    "p": 0.243,
+    "signal_mean_forecast_mae": 2.89,
+    "implied": 1.64
+   },
+   "forward": {
+    "obs": 14,
     "days": 3,
-    "hitObs": 8,
-    "up": 8,
+    "hitObs": 7,
+    "up": 7,
     "down": 7,
     "rate": 53.33,
     "lo": 14.03,
     "hi": 88.89,
-    "base": 46.92,
-    "p": 0.412,
-    "signal_mean_forecast_mae": 2.39,
-    "implied": 0.8
-   },
-   "forward": {
-    "obs": 10,
-    "days": 2,
-    "hitObs": 3,
-    "up": 3,
-    "down": 7,
-    "rate": 30,
-    "lo": 3.73,
-    "hi": 82.57,
-    "base": 33.33,
-    "p": 0.54,
-    "signal_mean_forecast_mae": 0.88,
-    "implied": -0.99
+    "base": 38.71,
+    "p": 0.302,
+    "signal_mean_forecast_mae": 2.36,
+    "implied": 0.66
    }
   },
   "bhPass": false
@@ -3024,32 +3024,32 @@
     "implied": 0.17
    },
    "holdout": {
-    "obs": 32,
-    "days": 15,
-    "hitObs": 17,
-    "up": 17,
+    "obs": 35,
+    "days": 16,
+    "hitObs": 20,
+    "up": 20,
     "down": 15,
-    "rate": 53.33,
-    "lo": 30.12,
-    "hi": 75.19,
-    "base": 46.92,
-    "p": 0.309,
-    "signal_mean_forecast_mae": 1.76,
-    "implied": 0.46
+    "rate": 56.25,
+    "lo": 33.18,
+    "hi": 76.9,
+    "base": 47.62,
+    "p": 0.245,
+    "signal_mean_forecast_mae": 2.08,
+    "implied": 0.93
    },
    "forward": {
-    "obs": 2,
-    "days": 1,
-    "hitObs": 0,
-    "up": 0,
+    "obs": 5,
+    "days": 2,
+    "hitObs": 3,
+    "up": 3,
     "down": 2,
-    "rate": 0,
-    "lo": 0,
-    "hi": 79.35,
-    "base": 36.54,
-    "p": 0.776,
-    "signal_mean_forecast_mae": 1.19,
-    "implied": -2.18
+    "rate": 50,
+    "lo": 9.45,
+    "hi": 90.55,
+    "base": 42.11,
+    "p": 0.411,
+    "signal_mean_forecast_mae": 3.91,
+    "implied": 2.71
    }
   },
   "bhPass": false
@@ -3092,8 +3092,8 @@
     "rate": 56.25,
     "lo": 25.89,
     "hi": 82.55,
-    "base": 53.08,
-    "p": 0.429,
+    "base": 52.38,
+    "p": 0.413,
     "signal_mean_forecast_mae": 2.81,
     "implied": -0.83
    },
@@ -3106,8 +3106,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 48.65,
-    "p": 0.835,
+    "base": 42.86,
+    "p": 0.807,
     "signal_mean_forecast_mae": 0.07,
     "implied": 4.17
    }
@@ -3152,8 +3152,8 @@
     "rate": 42.98,
     "lo": 23.83,
     "hi": 64.5,
-    "base": 53.08,
-    "p": 0.811,
+    "base": 52.38,
+    "p": 0.794,
     "signal_mean_forecast_mae": 2.96,
     "implied": 0
    },
@@ -3166,8 +3166,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 65.76,
-    "base": 48.65,
-    "p": 0.916,
+    "base": 42.86,
+    "p": 0.89,
     "signal_mean_forecast_mae": 1.32,
     "implied": 3.29
    }
@@ -3212,8 +3212,8 @@
     "rate": 33.61,
     "lo": 13.99,
     "hi": 61.18,
-    "base": 46.92,
-    "p": 0.822,
+    "base": 47.62,
+    "p": 0.834,
     "signal_mean_forecast_mae": 3.04,
     "implied": -1.76
    },
@@ -3226,8 +3226,8 @@
     "rate": 50,
     "lo": 9.45,
     "hi": 90.55,
-    "base": 57.14,
-    "p": 0.581,
+    "base": 63.64,
+    "p": 0.656,
     "signal_mean_forecast_mae": 5.58,
     "implied": 6.91
    }
@@ -3272,8 +3272,8 @@
     "rate": 63.89,
     "lo": 41.15,
     "hi": 81.74,
-    "base": 53.08,
-    "p": 0.179,
+    "base": 52.38,
+    "p": 0.164,
     "signal_mean_forecast_mae": 2.86,
     "implied": -0.22
    },
@@ -3286,8 +3286,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 30.43,
-    "p": 0.746,
+    "base": 25,
+    "p": 0.718,
     "signal_mean_forecast_mae": 0,
     "implied": 4.22
    }
@@ -3332,8 +3332,8 @@
     "rate": 34.52,
     "lo": 11.18,
     "hi": 68.84,
-    "base": 53.08,
-    "p": 0.837,
+    "base": 52.38,
+    "p": 0.828,
     "signal_mean_forecast_mae": 2.61,
     "implied": 0.34
    },
@@ -3346,8 +3346,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 30.43,
-    "p": 0.746,
+    "base": 25,
+    "p": 0.718,
     "signal_mean_forecast_mae": 3.48,
     "implied": 7.47
    }
@@ -3392,8 +3392,8 @@
     "rate": 61.36,
     "lo": 33.48,
     "hi": 83.37,
-    "base": 53.08,
-    "p": 0.291,
+    "base": 52.38,
+    "p": 0.275,
     "signal_mean_forecast_mae": 2.66,
     "implied": -1.38
    },
@@ -3406,8 +3406,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 30.43,
-    "p": 0.746,
+    "base": 25,
+    "p": 0.718,
     "signal_mean_forecast_mae": 0.37,
     "implied": 4.42
    }
@@ -3452,8 +3452,8 @@
     "rate": 48.33,
     "lo": 17.76,
     "hi": 80.21,
-    "base": 53.08,
-    "p": 0.592,
+    "base": 52.38,
+    "p": 0.579,
     "signal_mean_forecast_mae": 2.08,
     "implied": -0.28
    },
@@ -3466,8 +3466,8 @@
     "rate": 0,
     "lo": 0,
     "hi": 79.35,
-    "base": 30.43,
-    "p": 0.746,
+    "base": 25,
+    "p": 0.718,
     "signal_mean_forecast_mae": 0.42,
     "implied": 4.54
    }
@@ -3512,8 +3512,8 @@
     "rate": 65,
     "lo": 23.47,
     "hi": 91.84,
-    "base": 46.92,
-    "p": 0.234,
+    "base": 47.62,
+    "p": 0.243,
     "signal_mean_forecast_mae": 3.03,
     "implied": 0.15
    },
@@ -3526,7 +3526,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": 61.54,
+    "base": 72.22,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -3572,8 +3572,8 @@
     "rate": 64.29,
     "lo": 30.26,
     "hi": 88.19,
-    "base": 46.92,
-    "p": 0.179,
+    "base": 47.62,
+    "p": 0.189,
     "signal_mean_forecast_mae": 2.03,
     "implied": -0.46
    },
@@ -3586,7 +3586,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": null,
+    "base": 100,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -3632,8 +3632,8 @@
     "rate": 42.86,
     "lo": 24.47,
     "hi": 63.45,
-    "base": 46.92,
-    "p": 0.645,
+    "base": 47.62,
+    "p": 0.669,
     "signal_mean_forecast_mae": 2.91,
     "implied": -0.4
    },
@@ -3646,7 +3646,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": null,
+    "base": 100,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -3692,8 +3692,8 @@
     "rate": 41.18,
     "lo": 21.61,
     "hi": 63.99,
-    "base": 46.92,
-    "p": 0.682,
+    "base": 47.62,
+    "p": 0.703,
     "signal_mean_forecast_mae": 3.42,
     "implied": 0.66
    },
@@ -3706,7 +3706,7 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": null,
+    "base": 100,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
@@ -3752,8 +3752,8 @@
     "rate": 65.48,
     "lo": 31.16,
     "hi": 88.82,
-    "base": 46.92,
-    "p": 0.163,
+    "base": 47.62,
+    "p": 0.172,
     "signal_mean_forecast_mae": 2.61,
     "implied": 0.34
    },
@@ -3766,12 +3766,29 @@
     "rate": null,
     "lo": null,
     "hi": null,
-    "base": null,
+    "base": 100,
     "p": null,
     "signal_mean_forecast_mae": null,
     "implied": null
    }
   },
+  "bhPass": false
+ },
+ {
+  "key": "S045@v1",
+  "id": "S045",
+  "version": 1,
+  "name": "创业板暴涨与外盘半导体大涨共振强动量",
+  "sourceType": "复盘提炼",
+  "proposedBy": "review",
+  "scope": "*",
+  "when": "cyb_prev > 8 && sox_on > 3",
+  "vote": 1,
+  "createdAt": "2026-12-01",
+  "proposedFrom": "2026-11-30",
+  "status": "实验中",
+  "pending": null,
+  "stats": null,
   "bhPass": false
  }
 ]

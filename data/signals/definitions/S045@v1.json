@@ -1,0 +1,13 @@
+{
+ "key": "S045@v1",
+ "id": "S045",
+ "version": 1,
+ "name": "创业板暴涨与外盘半导体大涨共振强动量",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "cyb_prev > 8 && sox_on > 3",
+ "vote": 1,
+ "createdAt": "2026-12-01",
+ "proposedFrom": "2026-11-30"
+}
