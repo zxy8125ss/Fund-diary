@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-03",
+ "batch": "evening",
+ "snapshotId": "2026-12-03/evening",
+ "runId": "46896338380",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-02T21:53:43+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 10.19
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 10.19,
+     "vol20": 1.96
+    }
+   }
+  ],
+  "005698": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 8.23
+    }
+   },
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 5.57
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 5.57,
+     "vol20": 3.73
+    }
+   }
+  ],
+  "024481": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 20.01
+    }
+   },
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 5.93
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 5.93,
+     "vol20": 5.28
+    }
+   }
+  ],
+  "015060": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 19.37
+    }
+   },
+   {
+    "signal": "R011",
+    "key": "R011@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "dev": -2.06
+    }
+   },
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 9.95
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 9.95,
+     "vol20": 4.01
+    }
+   }
+  ],
+  "001672": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 18.73
+    }
+   }
+  ]
+ }
+}
