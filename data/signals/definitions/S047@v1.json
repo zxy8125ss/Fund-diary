@@ -1,0 +1,13 @@
+{
+ "key": "S047@v1",
+ "id": "S047",
+ "version": 1,
+ "name": "高弹性科技板块大幅跑赢后溢价回吐",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 > 5 && dev > 2.0 && vol20 > 0.03",
+ "vote": -1,
+ "createdAt": "2026-12-03",
+ "proposedFrom": "2026-12-02"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "S046@v1",
+ "id": "S046",
+ "version": 1,
+ "name": "外盘半导体大涨叠加国内高波动补涨共振",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "sox_on > 1.5 && vol20 > 0.025 && cyb_prev < -1",
+ "vote": 1,
+ "createdAt": "2026-12-03",
+ "proposedFrom": "2026-12-02"
+}
