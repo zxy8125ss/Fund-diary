@@ -1,0 +1,13 @@
+{
+ "key": "S049@v1",
+ "id": "S049",
+ "version": 1,
+ "name": "连涨后创业板走弱共振回调",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "mom5 > 8 && cyb_prev < 0.2",
+ "vote": -1,
+ "createdAt": "2026-12-04",
+ "proposedFrom": "2026-12-03"
+}

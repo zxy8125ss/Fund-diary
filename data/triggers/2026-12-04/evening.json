@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-04",
+ "batch": "evening",
+ "snapshotId": "2026-12-04/evening",
+ "runId": "47151176063",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-04T00:29:51+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 4
+    }
+   }
+  ],
+  "005698": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 10.76
+    }
+   },
+   {
+    "signal": "S049",
+    "key": "S049@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": -0.8,
+     "mom5": 10.76
+    }
+   }
+  ],
+  "024481": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 17.55
+    }
+   },
+   {
+    "signal": "S049",
+    "key": "S049@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": -0.8,
+     "mom5": 17.55
+    }
+   }
+  ],
+  "015060": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 19.04
+    }
+   },
+   {
+    "signal": "S049",
+    "key": "S049@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": -0.8,
+     "mom5": 19.04
+    }
+   }
+  ],
+  "001672": [
+   {
+    "signal": "R004",
+    "key": "R004@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": 18.7
+    }
+   },
+   {
+    "signal": "R018",
+    "key": "R018@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.06
+    }
+   },
+   {
+    "signal": "S021",
+    "key": "S021@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.06,
+     "vol20": 4.22
+    }
+   },
+   {
+    "signal": "S049",
+    "key": "S049@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": -0.8,
+     "mom5": 18.7
+    }
+   }
+  ]
+ }
+}

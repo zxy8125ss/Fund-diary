@@ -1,0 +1,13 @@
+{
+ "key": "S048@v1",
+ "id": "S048",
+ "version": 1,
+ "name": "高位动量衰竭回吐",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 > 5 && mom5 > 8 && dev > 1.5",
+ "vote": -1,
+ "createdAt": "2026-12-04",
+ "proposedFrom": "2026-12-03"
+}
