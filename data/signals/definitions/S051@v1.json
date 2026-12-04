@@ -1,0 +1,13 @@
+{
+ "key": "S051@v1",
+ "id": "S051",
+ "version": 1,
+ "name": "高位动量破位与创业板共振跳水",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 > 3.0 && cyb_prev < -0.5",
+ "vote": -1,
+ "createdAt": "2026-12-05",
+ "proposedFrom": "2026-12-04"
+}
