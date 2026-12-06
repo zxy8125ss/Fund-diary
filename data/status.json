@@ -1,11 +1,9 @@
 {
- "lastRun": "2026-12-07T05:47:56+08:00",
- "runId": "47706064820",
+ "lastRun": "2026-12-07T06:03:25+08:00",
+ "runId": "47707634085",
  "trigger": "schedule",
  "report": [
-  "快讯源失败：新浪 fetch failed",
-  "2026-12-07 evening 批次：快照 168 条，草稿已生成",
-  "快讯源失败：新浪 fetch failed"
+  "2026-12-07 evening 批次已存在"
  ],
  "split": {
   "research": [
