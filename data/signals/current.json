@@ -3503,11 +3503,101 @@
  "S052@v1": {
   "status": "实验中",
   "since": "2026-12-08",
-  "pending": null
+  "pending": null,
+  "stats": {
+   "research": {
+    "obs": 45,
+    "days": 19,
+    "hitObs": 17,
+    "up": 28,
+    "down": 17,
+    "rate": 39.04,
+    "lo": 20.79,
+    "hi": 60.97,
+    "base": 44.1,
+    "p": 0.672,
+    "signal_mean_forecast_mae": 4.71,
+    "implied": 1.32
+   },
+   "holdout": {
+    "obs": 43,
+    "days": 21,
+    "hitObs": 20,
+    "up": 23,
+    "down": 20,
+    "rate": 47.62,
+    "lo": 28.34,
+    "hi": 67.63,
+    "base": 52.87,
+    "p": 0.685,
+    "signal_mean_forecast_mae": 2.82,
+    "implied": 0.29
+   },
+   "forward": {
+    "obs": 0,
+    "days": 0,
+    "hitObs": 0,
+    "up": 0,
+    "down": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null,
+    "base": null,
+    "p": null,
+    "signal_mean_forecast_mae": null,
+    "implied": null
+   }
+  },
+  "bhPass": false
  },
  "S053@v1": {
   "status": "实验中",
   "since": "2026-12-08",
-  "pending": null
+  "pending": null,
+  "stats": {
+   "research": {
+    "obs": 19,
+    "days": 7,
+    "hitObs": 5,
+    "up": 5,
+    "down": 14,
+    "rate": 20,
+    "lo": 4.55,
+    "hi": 56.71,
+    "base": 55.9,
+    "p": 0.972,
+    "signal_mean_forecast_mae": 2.38,
+    "implied": -1.71
+   },
+   "holdout": {
+    "obs": 23,
+    "days": 7,
+    "hitObs": 12,
+    "up": 12,
+    "down": 11,
+    "rate": 40.71,
+    "lo": 14.57,
+    "hi": 73.43,
+    "base": 47.13,
+    "p": 0.633,
+    "signal_mean_forecast_mae": 2.6,
+    "implied": 0.09
+   },
+   "forward": {
+    "obs": 0,
+    "days": 0,
+    "hitObs": 0,
+    "up": 0,
+    "down": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null,
+    "base": null,
+    "p": null,
+    "signal_mean_forecast_mae": null,
+    "implied": null
+   }
+  },
+  "bhPass": false
  }
 }
