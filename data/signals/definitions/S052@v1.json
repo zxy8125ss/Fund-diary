@@ -1,0 +1,13 @@
+{
+ "key": "S052@v1",
+ "id": "S052",
+ "version": 1,
+ "name": "PCB高弹性持仓恐慌杀跌",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 < -4.0 && prev < -2.0",
+ "vote": -1,
+ "createdAt": "2026-12-08",
+ "proposedFrom": "2026-12-07"
+}

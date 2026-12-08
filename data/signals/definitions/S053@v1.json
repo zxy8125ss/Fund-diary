@@ -1,0 +1,13 @@
+{
+ "key": "S053@v1",
+ "id": "S053",
+ "version": 1,
+ "name": "外盘极值暴跌下A股半导体超跌反抽",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "sox_on < -5.0 && prev < -1.0",
+ "vote": 1,
+ "createdAt": "2026-12-08",
+ "proposedFrom": "2026-12-07"
+}
