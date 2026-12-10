@@ -1,0 +1,13 @@
+{
+ "key": "S055@v1",
+ "id": "S055",
+ "version": 1,
+ "name": "超跌动量破位诱多反弹",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 < -3 && dev < -1 && prev > 2",
+ "vote": -1,
+ "createdAt": "2026-12-10",
+ "proposedFrom": "2026-12-09"
+}

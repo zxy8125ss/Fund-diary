@@ -342,7 +342,10 @@
   "2026-12-09": {
    "batches": [
     "morning"
-   ]
+   ],
+   "result": true,
+   "user": false,
+   "review": true
   }
  }
 }
