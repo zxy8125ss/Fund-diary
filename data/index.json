@@ -346,6 +346,11 @@
    "result": true,
    "user": false,
    "review": true
+  },
+  "2026-12-11": {
+   "batches": [
+    "evening"
+   ]
   }
  }
 }

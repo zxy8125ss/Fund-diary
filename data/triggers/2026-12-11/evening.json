@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-11",
+ "batch": "evening",
+ "snapshotId": "2026-12-11/evening",
+ "runId": "48566202299",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-10T22:19:03+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R011",
+    "key": "R011@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "dev": -2.99
+    }
+   },
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 8.4
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 8.4,
+     "vol20": 1.76
+    }
+   }
+  ],
+  "005698": [],
+  "024481": [
+   {
+    "signal": "R003",
+    "key": "R003@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "mom5": -10.01
+    }
+   },
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 3.41
+    }
+   },
+   {
+    "signal": "S035",
+    "key": "S035@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 1.52,
+     "mom5": -10.01,
+     "vol20": 4.99
+    }
+   }
+  ],
+  "015060": [
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 4.36
+    }
+   },
+   {
+    "signal": "S035",
+    "key": "S035@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 1.52,
+     "mom5": -5.64,
+     "vol20": 4.26
+    }
+   }
+  ],
+  "001672": []
+ }
+}
