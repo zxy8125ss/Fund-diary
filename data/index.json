@@ -350,7 +350,10 @@
   "2026-12-11": {
    "batches": [
     "evening"
-   ]
+   ],
+   "result": true,
+   "user": false,
+   "review": true
   }
  }
 }

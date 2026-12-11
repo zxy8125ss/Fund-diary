@@ -1,0 +1,13 @@
+{
+ "key": "S056@v1",
+ "id": "S056",
+ "version": 1,
+ "name": "超跌反弹一日游诱多杀跌",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "mom5 < -8 && prev > 1.5 && ndx_on < -0.5",
+ "vote": -1,
+ "createdAt": "2026-12-11",
+ "proposedFrom": "2026-12-11"
+}
