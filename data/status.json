@@ -1,10 +1,11 @@
 {
- "lastRun": "2026-12-14T22:42:22+08:00",
- "runId": "49312086528",
+ "lastRun": "2026-12-14T22:56:09+08:00",
+ "runId": "49315001918",
  "trigger": "schedule",
  "report": [
   "2026-12-15 evening 批次已存在",
-  "快讯源失败：新浪 fetch failed"
+  "快讯源失败：新浪 fetch failed",
+  "最新消息面摘要失败：Gemini 不可用"
  ],
  "split": {
   "research": [
