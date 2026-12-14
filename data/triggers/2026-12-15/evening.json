@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-15",
+ "batch": "evening",
+ "snapshotId": "2026-12-15/evening",
+ "runId": "49302234958",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-14T21:54:21+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R012",
+    "key": "R012@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "dev": 2.65
+    }
+   },
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.04
+    }
+   }
+  ],
+  "005698": [],
+  "024481": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.04
+    }
+   }
+  ],
+  "015060": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.04
+    }
+   }
+  ],
+  "001672": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.04
+    }
+   }
+  ]
+ }
+}
