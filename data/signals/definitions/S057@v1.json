@@ -1,0 +1,13 @@
+{
+ "key": "S057@v1",
+ "id": "S057",
+ "version": 1,
+ "name": "港股科技大涨带动A股高弹性科技补涨",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "!qdii && hstech_prev > 1.5 && anc_mom3 < 0",
+ "vote": 1,
+ "createdAt": "2026-12-16",
+ "proposedFrom": "2026-12-15"
+}

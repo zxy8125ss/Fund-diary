@@ -358,6 +358,14 @@
   "2026-12-15": {
    "batches": [
     "evening"
+   ],
+   "result": true,
+   "user": false,
+   "review": true
+  },
+  "2026-12-16": {
+   "batches": [
+    "evening"
    ]
   }
  }

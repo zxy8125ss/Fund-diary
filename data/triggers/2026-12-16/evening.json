@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-16",
+ "batch": "evening",
+ "snapshotId": "2026-12-16/evening",
+ "runId": "49586116143",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-16T00:12:54+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R018",
+    "key": "R018@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.28
+    }
+   },
+   {
+    "signal": "S021",
+    "key": "S021@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.28,
+     "vol20": 1.74
+    }
+   },
+   {
+    "signal": "S036",
+    "key": "S036@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.28,
+     "dev": -1.9,
+     "vol20": 1.74
+    }
+   },
+   {
+    "signal": "S037",
+    "key": "S037@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 0.28,
+     "anc_mom3": -3.28
+    }
+   },
+   {
+    "signal": "S044",
+    "key": "S044@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 0.28,
+     "anc_mom3": -3.28,
+     "vol20": 1.74
+    }
+   }
+  ],
+  "005698": [
+   {
+    "signal": "R018",
+    "key": "R018@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.34
+    }
+   },
+   {
+    "signal": "S021",
+    "key": "S021@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": -3.34,
+     "vol20": 2.65
+    }
+   },
+   {
+    "signal": "S037",
+    "key": "S037@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 0.28,
+     "anc_mom3": -3.34
+    }
+   },
+   {
+    "signal": "S044",
+    "key": "S044@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "cyb_prev": 0.28,
+     "anc_mom3": -3.34,
+     "vol20": 2.65
+    }
+   }
+  ],
+  "024481": [],
+  "015060": [],
+  "001672": []
+ }
+}
