@@ -1,9 +1,10 @@
 {
- "lastRun": "2026-12-18T03:17:18+08:00",
- "runId": "50136106334",
+ "lastRun": "2026-12-18T04:34:48+08:00",
+ "runId": "50151430844",
  "trigger": "schedule",
  "report": [
-  "2026-12-18 evening 批次已存在"
+  "2026-12-18 evening 批次已存在",
+  "最新消息面摘要失败：Gemini 不可用"
  ],
  "split": {
   "research": [
