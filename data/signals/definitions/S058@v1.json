@@ -1,0 +1,13 @@
+{
+ "key": "S058@v1",
+ "id": "S058",
+ "version": 1,
+ "name": "外盘费半暴涨高开回吐压制",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "sox_on > 4.0 && prev > 0",
+ "vote": -1,
+ "createdAt": "2026-12-18",
+ "proposedFrom": "2026-12-17"
+}

@@ -1,0 +1,13 @@
+{
+ "key": "S059@v1",
+ "id": "S059",
+ "version": 1,
+ "name": "创业板弱修复偏离压制",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "cyb_prev > 0 && cyb_prev < 1.5 && dev < -1.5",
+ "vote": -1,
+ "createdAt": "2026-12-18",
+ "proposedFrom": "2026-12-17"
+}

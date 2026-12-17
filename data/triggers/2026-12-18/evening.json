@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-18",
+ "batch": "evening",
+ "snapshotId": "2026-12-18/evening",
+ "runId": "50132360822",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-18T02:58:46+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 3.2
+    }
+   }
+  ],
+  "005698": [],
+  "024481": [],
+  "015060": [],
+  "001672": []
+ }
+}
