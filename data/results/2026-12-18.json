@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-18",
+ "actual": {
+  "002910": -0.29,
+  "024481": -2.49,
+  "015060": -2.16,
+  "001672": -2.05
+ },
+ "scoredAt": "2026-12-19T02:49:40+08:00",
+ "comparisonCutoff": "2026-12-18T09:15:00+08:00",
+ "scores": {
+  "model": {
+   "002910": {
+    "pred": 0,
+    "actual": -0.29,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.29
+   },
+   "024481": {
+    "pred": 0,
+    "actual": -2.49,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.49
+   },
+   "015060": {
+    "pred": 0,
+    "actual": -2.16,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.16
+   },
+   "001672": {
+    "pred": 0,
+    "actual": -2.05,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.05
+   }
+  },
+  "bench_external_raw": {},
+  "bench_external_beta": {},
+  "bench_prev": {
+   "002910": {
+    "pred": 0.34,
+    "actual": -0.29,
+    "dirPred": "涨",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.63
+   },
+   "024481": {
+    "pred": 1.88,
+    "actual": -2.49,
+    "dirPred": "涨",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 4.37
+   },
+   "015060": {
+    "pred": 1.1,
+    "actual": -2.16,
+    "dirPred": "涨",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 3.26
+   },
+   "001672": {
+    "pred": 0.62,
+    "actual": -2.05,
+    "dirPred": "涨",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.67
+   }
+  },
+  "bench_zero": {
+   "002910": {
+    "pred": 0,
+    "actual": -0.29,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.29
+   },
+   "024481": {
+    "pred": 0,
+    "actual": -2.49,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.49
+   },
+   "015060": {
+    "pred": 0,
+    "actual": -2.16,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.16
+   },
+   "001672": {
+    "pred": 0,
+    "actual": -2.05,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 2.05
+   }
+  }
+ },
+ "meta": {
+  "user": {
+   "status": "absent"
+  },
+  "ai": {
+   "status": "absent"
+  },
+  "model": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-12-18T02:58:46+08:00",
+   "snapshotId": "2026-12-18/evening",
+   "modelVersion": "v1.0"
+  },
+  "bench_external_raw": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-12-18T02:58:46+08:00",
+   "snapshotId": "2026-12-18/evening"
+  },
+  "bench_external_beta": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-12-18T02:58:46+08:00",
+   "snapshotId": "2026-12-18/evening"
+  },
+  "bench_prev": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-12-18T02:58:46+08:00",
+   "snapshotId": "2026-12-18/evening"
+  },
+  "bench_zero": {
+   "status": "ok",
+   "batch": "evening",
+   "asOf": "2026-12-18T02:58:46+08:00",
+   "snapshotId": "2026-12-18/evening"
+  }
+ },
+ "versions": [
+  {
+   "v": 1,
+   "at": "2026-12-19T02:49:40+08:00",
+   "actual": {
+    "002910": -0.29,
+    "024481": -2.49,
+    "015060": -2.16,
+    "001672": -2.05
+   },
+   "source": "天天基金",
+   "reason": "首次结算"
+  }
+ ]
+}
