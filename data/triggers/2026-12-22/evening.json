@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-22",
+ "batch": "evening",
+ "snapshotId": "2026-12-22/evening",
+ "runId": "50909539778",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-22T06:01:50+08:00",
+ "funds": {
+  "002910": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.53
+    }
+   }
+  ],
+  "005698": [
+   {
+    "signal": "R017",
+    "key": "R017@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 6.18
+    }
+   },
+   {
+    "signal": "S032",
+    "key": "S032@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "anc_mom3": 6.18,
+     "vol20": 2.4
+    }
+   }
+  ],
+  "024481": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.53
+    }
+   },
+   {
+    "signal": "S057",
+    "key": "S057@v1",
+    "status": "实验中",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.53,
+     "anc_mom3": -0.32
+    }
+   }
+  ],
+  "015060": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.53
+    }
+   }
+  ],
+  "001672": [
+   {
+    "signal": "R014",
+    "key": "R014@v1",
+    "status": "待验证",
+    "triggered": true,
+    "inputs": {
+     "hstech_prev": 2.53
+    }
+   }
+  ]
+ }
+}

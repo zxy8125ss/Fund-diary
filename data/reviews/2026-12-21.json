@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-21",
+ "subject": "ai",
+ "createdAt": "2026-12-22T06:01:50+08:00",
+ "aiModel": null,
+ "summary": "",
+ "lessons": [],
+ "tradeReview": [],
+ "playbookBefore": 22,
+ "playbookChange": null,
+ "right": [],
+ "wrong": [],
+ "bestSignal": null,
+ "misleading": null,
+ "nextTime": [],
+ "hindsight": [
+  {
+   "fund": "002910",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "002910",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "科创50 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "002910",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "快讯 可获得于 2026-12-18T17:01:37+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "002910",
+   "reason": 2,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "易方达供给改革 上一净值日涨跌 可获得于 2026-12-18T21:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "005698",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "005698",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "标普500 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "005698",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "快讯 可获得于 2026-12-19T05:13:45+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "005698",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "快讯 可获得于 2026-12-19T05:17:15+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "005698",
+   "reason": 2,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "024481",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "财通品质甄选 上一净值日涨跌 可获得于 2026-12-18T21:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "024481",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "财通品质甄选 锚定（PCB） 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "024481",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "024481",
+   "reason": 2,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "财通品质甄选 锚定（PCB） 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "015060",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "华夏节能环保 上一净值日涨跌 可获得于 2026-12-18T21:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "015060",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "华夏节能环保 锚定（元件） 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "015060",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "015060",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "快讯 可获得于 2026-12-19T05:13:45+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "015060",
+   "reason": 2,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "华夏节能环保 锚定（元件） 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "001672",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "创业板指 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "001672",
+   "reason": 0,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "国寿智慧生活 上一净值日涨跌 可获得于 2026-12-18T21:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "001672",
+   "reason": 1,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "纳斯达克100 可获得于 2026-12-19T05:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  },
+  {
+   "fund": "001672",
+   "reason": 2,
+   "verdict": "预测前已成立",
+   "suspected_hindsight": false,
+   "evidence": "创业板指 可获得于 2026-12-18T15:00:00+08:00，锁定于 2026-12-21T02:16:57+08:00",
+   "by": "rule"
+  }
+ ],
+ "ablation": []
+}
