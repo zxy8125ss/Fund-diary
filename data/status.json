@@ -1,9 +1,10 @@
 {
- "lastRun": "2026-12-21T04:06:14+08:00",
- "runId": "50673527221",
+ "lastRun": "2026-12-21T09:31:37+08:00",
+ "runId": "50708004258",
  "trigger": "schedule",
  "report": [
-  "2026-12-21 evening 批次已存在"
+  "不在批次时间窗内，只做结算",
+  "快讯源失败：新浪 fetch failed"
  ],
  "split": {
   "research": [
