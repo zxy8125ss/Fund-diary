@@ -1,0 +1,13 @@
+{
+ "key": "S060@v1",
+ "id": "S060",
+ "version": 1,
+ "name": "港股强A股弱动量破位陷阱",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "!qdii && hstech_prev > 1.5 && anc_mom3 < -3",
+ "vote": -1,
+ "createdAt": "2026-12-23",
+ "proposedFrom": "2026-12-22"
+}

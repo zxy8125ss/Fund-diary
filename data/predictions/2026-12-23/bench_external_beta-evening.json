@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-23",
+ "predictor": "bench_external_beta",
+ "batch": "evening",
+ "snapshotId": "2026-12-23/evening",
+ "asOf": "2026-12-23T04:23:26+08:00",
+ "runId": "51160792008",
+ "trigger": "schedule",
+ "generatedAt": "2026-12-23T04:23:26+08:00",
+ "modelVersion": "v1.0",
+ "funds": {
+  "002910": {
+   "value": null
+  },
+  "005698": {
+   "value": null
+  },
+  "024481": {
+   "value": null
+  },
+  "015060": {
+   "value": null
+  },
+  "001672": {
+   "value": null
+  }
+ },
+ "overall": {
+  "value": null,
+  "method": "简单平均"
+ }
+}
