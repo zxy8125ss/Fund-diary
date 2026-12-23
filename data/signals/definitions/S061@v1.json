@@ -1,0 +1,13 @@
+{
+ "key": "S061@v1",
+ "id": "S061",
+ "version": 1,
+ "name": "PCB硬件极端动量杀跌惯性",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 < -5.0 && prev < -3.0",
+ "vote": -1,
+ "createdAt": "2026-12-24",
+ "proposedFrom": "2026-12-23"
+}
