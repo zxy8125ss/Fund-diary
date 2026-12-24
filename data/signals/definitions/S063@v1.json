@@ -1,0 +1,13 @@
+{
+ "key": "S063@v1",
+ "id": "S063",
+ "version": 1,
+ "name": "创业板暴跌叠加高波动极端超跌反弹",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "cyb_prev < -2.5 && prev < -3.0 && vol20 > 0.025",
+ "vote": 1,
+ "createdAt": "2026-12-25",
+ "proposedFrom": "2026-12-24"
+}

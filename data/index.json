@@ -412,6 +412,14 @@
   "2026-12-24": {
    "batches": [
     "evening"
+   ],
+   "result": true,
+   "user": false,
+   "review": true
+  },
+  "2026-12-25": {
+   "batches": [
+    "evening"
    ]
   }
  }
