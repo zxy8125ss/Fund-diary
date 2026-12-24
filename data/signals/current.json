@@ -4053,6 +4053,51 @@
  "S063@v1": {
   "status": "实验中",
   "since": "2026-12-25",
-  "pending": null
+  "pending": null,
+  "stats": {
+   "research": {
+    "obs": 41,
+    "days": 13,
+    "hitObs": 24,
+    "up": 24,
+    "down": 17,
+    "rate": 61.03,
+    "lo": 35.08,
+    "hi": 81.94,
+    "base": 55.9,
+    "p": 0.355,
+    "signal_mean_forecast_mae": 4.32,
+    "implied": 0.13
+   },
+   "holdout": {
+    "obs": 57,
+    "days": 21,
+    "hitObs": 30,
+    "up": 30,
+    "down": 27,
+    "rate": 51.59,
+    "lo": 31.69,
+    "hi": 71,
+    "base": 48.06,
+    "p": 0.373,
+    "signal_mean_forecast_mae": 3.03,
+    "implied": -0.31
+   },
+   "forward": {
+    "obs": 0,
+    "days": 0,
+    "hitObs": 0,
+    "up": 0,
+    "down": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null,
+    "base": null,
+    "p": null,
+    "signal_mean_forecast_mae": null,
+    "implied": null
+   }
+  },
+  "bhPass": false
  }
 }
