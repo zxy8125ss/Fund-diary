@@ -1,0 +1,13 @@
+{
+ "key": "S065@v1",
+ "id": "S065",
+ "version": 1,
+ "name": "高波动硬件连续动量破位加速",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "vol20 > 0.025 && anc_mom3 < -5 && prev < -3",
+ "vote": -1,
+ "createdAt": "2026-12-26",
+ "proposedFrom": "2026-12-25"
+}

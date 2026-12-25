@@ -420,7 +420,10 @@
   "2026-12-25": {
    "batches": [
     "evening"
-   ]
+   ],
+   "result": true,
+   "user": false,
+   "review": true
   }
  }
 }

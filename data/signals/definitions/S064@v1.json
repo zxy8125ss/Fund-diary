@@ -1,0 +1,13 @@
+{
+ "key": "S064@v1",
+ "id": "S064",
+ "version": 1,
+ "name": "动量深破位下创业板微涨诱多杀跌",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "anc_mom3 < -4 && cyb_prev > 0 && cyb_prev < 1",
+ "vote": -1,
+ "createdAt": "2026-12-26",
+ "proposedFrom": "2026-12-25"
+}
