@@ -1,0 +1,13 @@
+{
+ "key": "S067@v1",
+ "id": "S067",
+ "version": 1,
+ "name": "休市无外盘指引走平",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "qdii && ndx_on == 0",
+ "vote": -1,
+ "createdAt": "2026-12-29",
+ "proposedFrom": "2026-12-28"
+}
