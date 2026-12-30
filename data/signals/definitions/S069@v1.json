@@ -1,0 +1,13 @@
+{
+ "key": "S069@v1",
+ "id": "S069",
+ "version": 1,
+ "name": "创业板动量压制下高弹性成长跟跌",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "cyb_prev < 0.5 && anc_mom3 < -3",
+ "vote": -1,
+ "createdAt": "2026-12-31",
+ "proposedFrom": "2026-12-30"
+}

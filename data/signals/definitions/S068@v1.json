@@ -1,0 +1,13 @@
+{
+ "key": "S068@v1",
+ "id": "S068",
+ "version": 1,
+ "name": "外盘费半深跌与国内硬件动量破位共振看空",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "sox_on < -1.5 && anc_mom3 < 0",
+ "vote": -1,
+ "createdAt": "2026-12-31",
+ "proposedFrom": "2026-12-30"
+}
