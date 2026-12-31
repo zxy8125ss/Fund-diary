@@ -1,0 +1,13 @@
+{
+ "key": "S071@v1",
+ "id": "S071",
+ "version": 1,
+ "name": "超跌跑输后的均值回归反抽",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "dev < -2.0 && prev < -1.5 && cyb_prev > -1.0",
+ "vote": 1,
+ "createdAt": "2027-01-01",
+ "proposedFrom": "2026-12-31"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:25:25+08:00",
+ "updatedAt": "2027-01-01T04:54:28+08:00",
  "sampleUnit": "交易日 × 基金",
  "predictors": {
   "user": {
@@ -11,49 +11,49 @@
    "lockedDays": 0
   },
   "bench_external_raw": {
-   "obs": 174,
+   "obs": 175,
    "days": 35,
-   "hit": 96,
-   "rate": 55.17,
-   "mae": 3.424
+   "hit": 97,
+   "rate": 55.43,
+   "mae": 3.405
   },
   "bench_external_beta": {
-   "obs": 174,
+   "obs": 175,
    "days": 35,
-   "hit": 88,
-   "rate": 50.57,
-   "mae": 2.399
+   "hit": 89,
+   "rate": 50.86,
+   "mae": 2.388
   },
   "bench_prev": {
-   "obs": 274,
-   "days": 55,
-   "hit": 126,
-   "rate": 45.99,
-   "mae": 3.404
+   "obs": 279,
+   "days": 56,
+   "hit": 127,
+   "rate": 45.52,
+   "mae": 3.387
   },
   "bench_zero": {
-   "obs": 274,
-   "days": 55,
+   "obs": 279,
+   "days": 56,
    "hit": 10,
-   "rate": 3.65,
-   "mae": 2.538
+   "rate": 3.58,
+   "mae": 2.519
   },
   "model": {
-   "obs": 274,
-   "days": 55,
+   "obs": 279,
+   "days": 56,
    "hit": 10,
-   "rate": 3.65,
-   "mae": 2.538
+   "rate": 3.58,
+   "mae": 2.519
   },
   "ai": {
-   "obs": 239,
-   "days": 48,
-   "hit": 122,
-   "rate": 51.05,
-   "mae": 2.88,
-   "rangeObs": 199,
-   "rangeHit": 48,
-   "rangeRate": 24.12
+   "obs": 244,
+   "days": 49,
+   "hit": 123,
+   "rate": 50.41,
+   "mae": 2.861,
+   "rangeObs": 204,
+   "rangeHit": 50,
+   "rangeRate": 24.51
   }
  },
  "compare": {
@@ -63,7 +63,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 3.424,
+     "bench": 3.405,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -72,7 +72,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 55.17,
+     "bench": 55.43,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -88,7 +88,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 2.399,
+     "bench": 2.388,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -97,7 +97,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 50.57,
+     "bench": 50.86,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -113,7 +113,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 3.404,
+     "bench": 3.387,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -122,7 +122,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 45.99,
+     "bench": 45.52,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -138,7 +138,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 2.538,
+     "bench": 2.519,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -147,7 +147,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 3.65,
+     "bench": 3.58,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -163,7 +163,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 2.538,
+     "bench": 2.519,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -172,7 +172,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 3.65,
+     "bench": 3.58,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -188,7 +188,7 @@
     "days": 0,
     "mae": {
      "mine": null,
-     "bench": 2.88,
+     "bench": 2.861,
      "improvePct": 100,
      "meanGain": null,
      "ci95": null,
@@ -197,7 +197,7 @@
     },
     "direction": {
      "mine": null,
-     "bench": 51.05,
+     "bench": 50.41,
      "liftPP": null,
      "wins": 0,
      "losses": 0,
@@ -211,26 +211,26 @@
   },
   "model": {
    "bench_external_raw": {
-    "obs": 174,
+    "obs": 175,
     "days": 35,
     "mae": {
-     "mine": 2.538,
-     "bench": 3.424,
-     "improvePct": 25.88,
-     "meanGain": 0.99,
+     "mine": 2.519,
+     "bench": 3.405,
+     "improvePct": 26.02,
+     "meanGain": 0.987,
      "ci95": [
-      0.309,
-      1.743
+      0.307,
+      1.742
      ],
      "signFlipP": 0.004,
-     "alwaysValidP": 0.368
+     "alwaysValidP": 0.371
     },
     "direction": {
-     "mine": 3.65,
-     "bench": 55.17,
-     "liftPP": -51.52,
+     "mine": 3.58,
+     "bench": 55.43,
+     "liftPP": -51.85,
      "wins": 3,
-     "losses": 96,
+     "losses": 97,
      "both": 0,
      "neither": 75,
      "ci95": [
@@ -242,12 +242,12 @@
     }
    },
    "bench_external_beta": {
-    "obs": 174,
+    "obs": 175,
     "days": 35,
     "mae": {
-     "mine": 2.538,
-     "bench": 2.399,
-     "improvePct": -5.79,
+     "mine": 2.519,
+     "bench": 2.388,
+     "improvePct": -5.49,
      "meanGain": -0.029,
      "ci95": [
       -0.246,
@@ -257,58 +257,58 @@
      "alwaysValidP": 1
     },
     "direction": {
-     "mine": 3.65,
-     "bench": 50.57,
-     "liftPP": -46.92,
+     "mine": 3.58,
+     "bench": 50.86,
+     "liftPP": -47.28,
      "wins": 2,
-     "losses": 87,
+     "losses": 88,
      "both": 1,
      "neither": 84,
      "ci95": [
-      -63.143,
-      -35.286
+      -63.429,
+      -35.429
      ],
      "signFlipP": 1,
      "alwaysValidP": 1
     }
    },
    "bench_prev": {
-    "obs": 274,
-    "days": 55,
+    "obs": 279,
+    "days": 56,
     "mae": {
-     "mine": 2.538,
-     "bench": 3.404,
-     "improvePct": 25.44,
-     "meanGain": 0.867,
+     "mine": 2.519,
+     "bench": 3.387,
+     "improvePct": 25.63,
+     "meanGain": 0.87,
      "ci95": [
-      0.419,
-      1.316
+      0.421,
+      1.311
      ],
      "signFlipP": 0,
-     "alwaysValidP": 0.047
+     "alwaysValidP": 0.039
     },
     "direction": {
-     "mine": 3.65,
-     "bench": 45.99,
-     "liftPP": -42.34,
+     "mine": 3.58,
+     "bench": 45.52,
+     "liftPP": -41.94,
      "wins": 10,
-     "losses": 126,
+     "losses": 127,
      "both": 0,
-     "neither": 138,
+     "neither": 142,
      "ci95": [
-      -51.636,
-      -33.182
+      -51.071,
+      -32.589
      ],
      "signFlipP": 1,
      "alwaysValidP": 1
     }
    },
    "bench_zero": {
-    "obs": 274,
-    "days": 55,
+    "obs": 279,
+    "days": 56,
     "mae": {
-     "mine": 2.538,
-     "bench": 2.538,
+     "mine": 2.519,
+     "bench": 2.519,
      "improvePct": 0,
      "meanGain": 0,
      "ci95": [
@@ -319,13 +319,13 @@
      "alwaysValidP": 1
     },
     "direction": {
-     "mine": 3.65,
-     "bench": 3.65,
+     "mine": 3.58,
+     "bench": 3.58,
      "liftPP": 0,
      "wins": 0,
      "losses": 0,
      "both": 10,
-     "neither": 264,
+     "neither": 269,
      "ci95": [
       0,
       0
@@ -337,30 +337,30 @@
   },
   "ai": {
    "bench_external_raw": {
-    "obs": 159,
+    "obs": 160,
     "days": 32,
     "mae": {
-     "mine": 2.88,
-     "bench": 3.424,
-     "improvePct": 15.89,
-     "meanGain": 0.668,
+     "mine": 2.861,
+     "bench": 3.405,
+     "improvePct": 15.98,
+     "meanGain": 0.671,
      "ci95": [
-      0.094,
+      0.098,
       1.269
      ],
      "signFlipP": 0.012,
-     "alwaysValidP": 0.505
+     "alwaysValidP": 0.499
     },
     "direction": {
-     "mine": 51.05,
-     "bench": 55.17,
-     "liftPP": -4.12,
+     "mine": 50.41,
+     "bench": 55.43,
+     "liftPP": -5.02,
      "wins": 13,
      "losses": 13,
-     "both": 73,
+     "both": 74,
      "neither": 60,
      "ci95": [
-      -10.469,
+      -9.375,
       10
      ],
      "signFlipP": 0.548,
@@ -368,93 +368,93 @@
     }
    },
    "bench_external_beta": {
-    "obs": 159,
+    "obs": 160,
     "days": 32,
     "mae": {
-     "mine": 2.88,
-     "bench": 2.399,
-     "improvePct": -20.05,
-     "meanGain": -0.317,
+     "mine": 2.861,
+     "bench": 2.388,
+     "improvePct": -19.81,
+     "meanGain": -0.312,
      "ci95": [
-      -0.652,
-      0.009
+      -0.648,
+      0.013
      ],
-     "signFlipP": 0.966,
+     "signFlipP": 0.962,
      "alwaysValidP": 1
     },
     "direction": {
-     "mine": 51.05,
-     "bench": 50.57,
-     "liftPP": 0.48,
+     "mine": 50.41,
+     "bench": 50.86,
+     "liftPP": -0.45,
      "wins": 18,
      "losses": 13,
-     "both": 68,
+     "both": 69,
      "neither": 60,
      "ci95": [
-      -8.281,
-      13.281
+      -7.5,
+      13.75
      ],
      "signFlipP": 0.328,
      "alwaysValidP": 1
     }
    },
    "bench_prev": {
-    "obs": 239,
-    "days": 48,
+    "obs": 244,
+    "days": 49,
     "mae": {
-     "mine": 2.88,
-     "bench": 3.404,
-     "improvePct": 15.39,
-     "meanGain": 0.677,
+     "mine": 2.861,
+     "bench": 3.387,
+     "improvePct": 15.53,
+     "meanGain": 0.673,
      "ci95": [
-      0.298,
-      1.013
+      0.319,
+      1.022
      ],
-     "signFlipP": 0,
-     "alwaysValidP": 0.084
+     "signFlipP": 0.001,
+     "alwaysValidP": 0.075
     },
     "direction": {
-     "mine": 51.05,
-     "bench": 45.99,
-     "liftPP": 5.06,
-     "wins": 49,
-     "losses": 30,
+     "mine": 50.41,
+     "bench": 45.52,
+     "liftPP": 4.89,
+     "wins": 50,
+     "losses": 31,
      "both": 73,
-     "neither": 87,
+     "neither": 90,
      "ci95": [
-      -2.5,
-      17.917
+      -1.939,
+      17.551
      ],
-     "signFlipP": 0.085,
+     "signFlipP": 0.091,
      "alwaysValidP": 0.822
     }
    },
    "bench_zero": {
-    "obs": 239,
-    "days": 48,
+    "obs": 244,
+    "days": 49,
     "mae": {
-     "mine": 2.88,
-     "bench": 2.538,
-     "improvePct": -13.48,
-     "meanGain": -0.334,
+     "mine": 2.861,
+     "bench": 2.519,
+     "improvePct": -13.58,
+     "meanGain": -0.339,
      "ci95": [
-      -0.7,
-      0.009
+      -0.689,
+      -0.009
      ],
-     "signFlipP": 0.967,
+     "signFlipP": 0.963,
      "alwaysValidP": 1
     },
     "direction": {
-     "mine": 51.05,
-     "bench": 3.65,
-     "liftPP": 47.4,
-     "wins": 122,
+     "mine": 50.41,
+     "bench": 3.58,
+     "liftPP": 46.83,
+     "wins": 123,
      "losses": 10,
      "both": 0,
-     "neither": 107,
+     "neither": 111,
      "ci95": [
-      35,
-      58.333
+      35.102,
+      57.551
      ],
      "signFlipP": 0,
      "alwaysValidP": 0
@@ -501,24 +501,24 @@
     "mae": 1.437
    },
    "bench_prev": {
-    "obs": 55,
-    "rate": 40,
-    "mae": 1.623
+    "obs": 56,
+    "rate": 41.07,
+    "mae": 1.639
    },
    "bench_zero": {
-    "obs": 55,
-    "rate": 5.45,
-    "mae": 1.141
+    "obs": 56,
+    "rate": 5.36,
+    "mae": 1.181
    },
    "model": {
-    "obs": 55,
-    "rate": 5.45,
-    "mae": 1.141
+    "obs": 56,
+    "rate": 5.36,
+    "mae": 1.181
    },
    "ai": {
-    "obs": 48,
-    "rate": 50,
-    "mae": 1.795
+    "obs": 49,
+    "rate": 48.98,
+    "mae": 1.844
    }
   },
   "005698": {
@@ -528,34 +528,34 @@
     "mae": null
    },
    "bench_external_raw": {
-    "obs": 34,
-    "rate": 41.18,
-    "mae": 2.709
+    "obs": 35,
+    "rate": 42.86,
+    "mae": 2.633
    },
    "bench_external_beta": {
-    "obs": 34,
-    "rate": 38.24,
-    "mae": 2.324
+    "obs": 35,
+    "rate": 40,
+    "mae": 2.272
    },
    "bench_prev": {
-    "obs": 54,
-    "rate": 50,
-    "mae": 3.348
+    "obs": 55,
+    "rate": 49.09,
+    "mae": 3.299
    },
    "bench_zero": {
-    "obs": 54,
-    "rate": 3.7,
-    "mae": 2.354
+    "obs": 55,
+    "rate": 3.64,
+    "mae": 2.323
    },
    "model": {
-    "obs": 54,
-    "rate": 3.7,
-    "mae": 2.354
+    "obs": 55,
+    "rate": 3.64,
+    "mae": 2.323
    },
    "ai": {
-    "obs": 47,
-    "rate": 42.55,
-    "mae": 2.705
+    "obs": 48,
+    "rate": 43.75,
+    "mae": 2.652
    }
   },
   "024481": {
@@ -575,24 +575,24 @@
     "mae": 3.219
    },
    "bench_prev": {
-    "obs": 55,
-    "rate": 50.91,
-    "mae": 4.802
+    "obs": 56,
+    "rate": 50,
+    "mae": 4.76
    },
    "bench_zero": {
-    "obs": 55,
-    "rate": 1.82,
-    "mae": 3.721
+    "obs": 56,
+    "rate": 1.79,
+    "mae": 3.657
    },
    "model": {
-    "obs": 55,
-    "rate": 1.82,
-    "mae": 3.721
+    "obs": 56,
+    "rate": 1.79,
+    "mae": 3.657
    },
    "ai": {
-    "obs": 48,
-    "rate": 56.25,
-    "mae": 3.749
+    "obs": 49,
+    "rate": 55.1,
+    "mae": 3.693
    }
   },
   "015060": {
@@ -612,24 +612,24 @@
     "mae": 2.521
    },
    "bench_prev": {
-    "obs": 55,
-    "rate": 43.64,
-    "mae": 3.615
+    "obs": 56,
+    "rate": 42.86,
+    "mae": 3.595
    },
    "bench_zero": {
-    "obs": 55,
-    "rate": 3.64,
-    "mae": 2.726
+    "obs": 56,
+    "rate": 3.57,
+    "mae": 2.702
    },
    "model": {
-    "obs": 55,
-    "rate": 3.64,
-    "mae": 2.726
+    "obs": 56,
+    "rate": 3.57,
+    "mae": 2.702
    },
    "ai": {
-    "obs": 48,
-    "rate": 52.08,
-    "mae": 3.054
+    "obs": 49,
+    "rate": 51.02,
+    "mae": 3.033
    }
   },
   "001672": {
@@ -649,24 +649,24 @@
     "mae": 2.491
    },
    "bench_prev": {
-    "obs": 55,
-    "rate": 45.45,
-    "mae": 3.628
+    "obs": 56,
+    "rate": 44.64,
+    "mae": 3.641
    },
    "bench_zero": {
-    "obs": 55,
-    "rate": 3.64,
-    "mae": 2.744
+    "obs": 56,
+    "rate": 3.57,
+    "mae": 2.726
    },
    "model": {
-    "obs": 55,
-    "rate": 3.64,
-    "mae": 2.744
+    "obs": 56,
+    "rate": 3.57,
+    "mae": 2.726
    },
    "ai": {
-    "obs": 48,
-    "rate": 54.17,
-    "mae": 3.091
+    "obs": 49,
+    "rate": 53.06,
+    "mae": 3.078
    }
   }
  },
@@ -689,10 +689,10 @@
  },
  "models": {
   "v1.0": {
-   "obs": 274,
+   "obs": 279,
    "hit": 10,
-   "rate": 3.65,
-   "mae": 2.538
+   "rate": 3.58,
+   "mae": 2.519
   }
  },
  "aiVersions": {
@@ -1120,13 +1120,22 @@
    "mae": 0.788
   },
   "draft-4@2026-12-30": {
-   "obs": 4,
-   "hit": 0,
+   "obs": 5,
+   "hit": 1,
    "modelNames": [
     "gemini-3.5-flash-lite"
    ],
+   "rate": 20,
+   "mae": 1.746
+  },
+  "draft-4@2026-12-31": {
+   "obs": 4,
+   "hit": 0,
+   "modelNames": [
+    "gemini-3.6-flash"
+   ],
    "rate": 0,
-   "mae": 2.143
+   "mae": 2.42
   }
  },
  "conclusionAi": {
@@ -1149,34 +1158,34 @@
     "reject": false
    }
   ],
-  "obs": 239,
-  "days": 48,
+  "obs": 244,
+  "days": 49,
   "gateOpen": true,
   "verdict": "no_evidence"
  },
  "playbook": {
   "P01": {
-   "uses": 15,
+   "uses": 16,
    "hits": 8,
-   "rate": 53.33,
+   "rate": 50,
    "inRange": 6,
-   "days": 15,
+   "days": 16,
    "trades": 3
   },
   "P03": {
-   "uses": 15,
+   "uses": 16,
    "hits": 5,
-   "rate": 33.33,
-   "inRange": 2,
-   "days": 15,
+   "rate": 31.25,
+   "inRange": 3,
+   "days": 16,
    "trades": 9
   },
   "P02": {
-   "uses": 20,
-   "hits": 11,
-   "rate": 55,
-   "inRange": 7,
-   "days": 20,
+   "uses": 21,
+   "hits": 12,
+   "rate": 57.14,
+   "inRange": 8,
+   "days": 21,
    "trades": 2
   },
   "P06": {
@@ -1185,15 +1194,15 @@
    "rate": null,
    "inRange": 0,
    "days": 0,
-   "trades": 23
+   "trades": 24
   },
   "P05": {
-   "uses": 20,
+   "uses": 21,
    "hits": 11,
-   "rate": 55,
+   "rate": 52.38,
    "inRange": 5,
-   "days": 20,
-   "trades": 15
+   "days": 21,
+   "trades": 16
   },
   "P04": {
    "uses": 11,
@@ -1214,12 +1223,12 @@
  },
  "aiLive": {
   "since": "2026-10-21",
-  "obs": 199,
-  "days": 46,
-  "rate": 48.24,
-  "mae": 3.117,
-  "rangeObs": 199,
-  "rangeRate": 24.12
+  "obs": 204,
+  "days": 47,
+  "rate": 47.55,
+  "mae": 3.089,
+  "rangeObs": 204,
+  "rangeRate": 24.51
  },
  "reliable": [
   {
@@ -1265,10 +1274,10 @@
   {
    "id": "R017",
    "name": "锚定指数近3日涨超3%（动量延续）",
-   "days": 105,
-   "rate": 57.26,
-   "lo": 47.7,
-   "hi": 66.3,
+   "days": 106,
+   "rate": 57.66,
+   "lo": 48.15,
+   "hi": 66.64,
    "base": 55.9,
    "status": "待验证"
   }
@@ -1287,10 +1296,10 @@
   {
    "id": "S002",
    "name": "波动率放大后的均值回归",
-   "days": 118,
-   "rate": 44.12,
-   "lo": 35.49,
-   "hi": 53.13,
+   "days": 119,
+   "rate": 43.75,
+   "lo": 35.17,
+   "hi": 52.72,
    "base": 44.1,
    "status": "待验证"
   },

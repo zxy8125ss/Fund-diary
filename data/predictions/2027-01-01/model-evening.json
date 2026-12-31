@@ -1,0 +1,44 @@
+{
+ "date": "2027-01-01",
+ "predictor": "model",
+ "batch": "evening",
+ "snapshotId": "2027-01-01/evening",
+ "asOf": "2027-01-01T04:54:28+08:00",
+ "runId": "53036688223",
+ "trigger": "schedule",
+ "generatedAt": "2027-01-01T04:54:28+08:00",
+ "modelVersion": "v1.0",
+ "funds": {
+  "002910": {
+   "value": 0,
+   "score": 0
+  },
+  "005698": {
+   "value": 0,
+   "score": 0
+  },
+  "024481": {
+   "value": 0,
+   "score": 0
+  },
+  "015060": {
+   "value": 0,
+   "score": 0
+  },
+  "001672": {
+   "value": 0,
+   "score": 0
+  }
+ },
+ "overall": {
+  "value": 0,
+  "method": "持仓加权",
+  "weights": {
+   "002910": 818.02,
+   "005698": 65.1,
+   "024481": 365.29,
+   "015060": 62.75,
+   "001672": 69.2
+  }
+ }
+}

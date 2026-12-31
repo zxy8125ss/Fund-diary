@@ -2,11 +2,12 @@
  "date": "2026-12-30",
  "actual": {
   "002910": 0.88,
+  "005698": -0.64,
   "024481": -2.29,
   "015060": -1.08,
   "001672": -2.62
  },
- "scoredAt": "2026-12-31T04:44:00+08:00",
+ "scoredAt": "2027-01-01T04:54:28+08:00",
  "comparisonCutoff": "2026-12-30T09:15:00+08:00",
  "scores": {
   "ai": {
@@ -20,6 +21,17 @@
     "lo": -1,
     "hi": 0.2,
     "inRange": false
+   },
+   "005698": {
+    "pred": -0.8,
+    "actual": -0.64,
+    "dirPred": "跌",
+    "dirActual": "跌",
+    "hit": true,
+    "absErr": 0.16,
+    "lo": -1.5,
+    "hi": -0.2,
+    "inRange": true
    },
    "024481": {
     "pred": 0.5,
@@ -64,6 +76,14 @@
     "hit": false,
     "absErr": 0.88
    },
+   "005698": {
+    "pred": 0,
+    "actual": -0.64,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.64
+   },
    "024481": {
     "pred": 0,
     "actual": -2.29,
@@ -97,6 +117,14 @@
     "dirActual": "涨",
     "hit": false,
     "absErr": 2.82
+   },
+   "005698": {
+    "pred": -0.6,
+    "actual": -0.64,
+    "dirPred": "跌",
+    "dirActual": "跌",
+    "hit": true,
+    "absErr": 0.04
    },
    "024481": {
     "pred": -1.94,
@@ -132,6 +160,14 @@
     "hit": false,
     "absErr": 1.34
    },
+   "005698": {
+    "pred": -0.14,
+    "actual": -0.64,
+    "dirPred": "跌",
+    "dirActual": "跌",
+    "hit": true,
+    "absErr": 0.5
+   },
    "024481": {
     "pred": -0.46,
     "actual": -2.29,
@@ -166,6 +202,14 @@
     "hit": true,
     "absErr": 0.65
    },
+   "005698": {
+    "pred": 0.02,
+    "actual": -0.64,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.66
+   },
    "024481": {
     "pred": 1.92,
     "actual": -2.29,
@@ -199,6 +243,14 @@
     "dirActual": "涨",
     "hit": false,
     "absErr": 0.88
+   },
+   "005698": {
+    "pred": 0,
+    "actual": -0.64,
+    "dirPred": "平",
+    "dirActual": "跌",
+    "hit": false,
+    "absErr": 0.64
    },
    "024481": {
     "pred": 0,
@@ -282,6 +334,19 @@
    },
    "source": "天天基金",
    "reason": "首次结算"
+  },
+  {
+   "v": 2,
+   "at": "2027-01-01T04:54:28+08:00",
+   "actual": {
+    "002910": 0.88,
+    "005698": -0.64,
+    "024481": -2.29,
+    "015060": -1.08,
+    "001672": -2.62
+   },
+   "source": "天天基金",
+   "reason": "净值补齐（QDII 晚到）"
   }
  ]
 }

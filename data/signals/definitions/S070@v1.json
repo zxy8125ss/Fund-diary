@@ -1,0 +1,13 @@
+{
+ "key": "S070@v1",
+ "id": "S070",
+ "version": 1,
+ "name": "外盘大跌下的本土动量独立反弹",
+ "sourceType": "复盘提炼",
+ "proposedBy": "review",
+ "scope": "*",
+ "when": "sox_on < -1.5 && anc_mom3 > 2.5",
+ "vote": 1,
+ "createdAt": "2027-01-01",
+ "proposedFrom": "2026-12-31"
+}
